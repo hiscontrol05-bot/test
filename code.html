@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu Selection List</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec6d",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#102218",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d1b13] dark:text-[#f8fcfa] antialiased">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 pb-2 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-base font-semibold leading-tight flex-1 text-center pr-10">Choose Lunch</h2>
+</header>
+<!-- Monologue Greeting -->
+<div class="px-6 pt-8 pb-6">
+<h1 class="text-[32px] font-bold leading-tight tracking-tight text-[#0d1b13] dark:text-[#f8fcfa]">
+                Just pick one from these.
+            </h1>
+<p class="mt-2 text-[#4c6656] dark:text-[#a8c2b3] text-sm font-medium">
+                No rush, no complicated recipes. Just simple goodness for today's box.
+            </p>
+</div>
+<!-- Menu List -->
+<main class="flex flex-col gap-6 px-4 pb-12">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2e22] p-4 shadow-sm border border-black/5 dark:border-white/5 transition-all hover:shadow-md">
+<div class="flex justify-between items-start gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary/20 text-[#0d7a3a] dark:text-primary text-[10px] font-bold uppercase tracking-wider">Simple</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-[#0d1b13] dark:text-[#f8fcfa]">Classic Egg Rolls</h3>
+<p class="text-sm text-[#4c6656] dark:text-[#a8c2b3] leading-relaxed">Golden, fluffy omelet rolls that fit perfectly in the corner of any box.</p>
+</div>
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-lg bg-center bg-no-repeat bg-cover" data-alt="Close up of sliced Japanese egg rolls" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAC-uHtMwBlrcBnhvL3ULlJyZU7SICWOhGnljmZq8SPeG7BKoj22cJuBBHtSsOYFTmn2pmydmiK6xXU2hXoRRzO926C4AX97AvXURF1zVDLO8uHlPS1ZS-ABZpCUo3H-vFYOKI1zPN444pxCthyCepum1-GPaypuO6jRHo2aXUa01IHJbu1nA9dzYNPLqKO0rInVPGeawr24amQ2GTMLi4SnG8mVZVHaK4wm79ucV3yOxvoi9f7eXcqdvkHGjfIQ8AGmw0t5K5J_ZA");'>
+</div>
+</div>
+<button class="w-full py-3 px-4 flex items-center justify-center gap-2 rounded-lg bg-primary text-[#0d1b13] font-bold text-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-lg">check_circle</span>
+                    Pick this one
+                </button>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2e22] p-4 shadow-sm border border-black/5 dark:border-white/5 transition-all hover:shadow-md">
+<div class="flex justify-between items-start gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary/20 text-[#0d7a3a] dark:text-primary text-[10px] font-bold uppercase tracking-wider">Hearty</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-[#0d1b13] dark:text-[#f8fcfa]">Teriyaki Chicken</h3>
+<p class="text-sm text-[#4c6656] dark:text-[#a8c2b3] leading-relaxed">Sweet and savory glazed chicken bites that kids always finish.</p>
+</div>
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-lg bg-center bg-no-repeat bg-cover" data-alt="Grilled chicken bites with teriyaki sauce glaze" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDs9NZADsvuEY9HGNtFyHUS2SuduNXZp4bLl1c3OuxYqKlomLKZCVEkxKMryEs9i_DX9q3KyloOjQEO9P_WrJGxprih3IoPwoxxwbn5q6dN4DIrY-lbuhMsLcG80Z2182kTxfAu1BygGtkKZP62BHp2ZArIdhRuFiNKn8pdj3LuzFdNGNQAA8cRUe0QPrXMq-me_QUuwZ1wjyNh1q_0NuwlCnAKnwxnK_kyPbsr7rTHmDu53aIEY2rP44e-4RzM4gngKJ4s4T93C1Y");'>
+</div>
+</div>
+<button class="w-full py-3 px-4 flex items-center justify-center gap-2 rounded-lg bg-primary/10 text-[#0d1b13] dark:text-primary font-bold text-sm transition-transform active:scale-95">
+                    Pick this one
+                </button>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2e22] p-4 shadow-sm border border-black/5 dark:border-white/5 transition-all hover:shadow-md">
+<div class="flex justify-between items-start gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary/20 text-[#0d7a3a] dark:text-primary text-[10px] font-bold uppercase tracking-wider">Quick</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-[#0d1b13] dark:text-[#f8fcfa]">Vegetable Sticks &amp; Dip</h3>
+<p class="text-sm text-[#4c6656] dark:text-[#a8c2b3] leading-relaxed">Colorful crunch with a creamy side. Zero cooking required.</p>
+</div>
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-lg bg-center bg-no-repeat bg-cover" data-alt="Fresh sliced carrots and cucumber with dip" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZx0T6dzlSR7aikq71-wZePRqhy67IWSdSng7gbXtZv72g1Xocmp2JA44hjngtR9_Uv3s_kiORl1gI8PM4HmlIzDRulRho3Z2ZZrnojyl_ghKZjead5f-7Iwt6q2WyNAh8g8Hw4Xk08JIyTSFd_r9u2-elGnosz1sLe402RQykqHsVyFxuBfsaYCm3WMPaipZLoavKnQvJvYl1wuh3KXBUoTIjqQeMmOuQDYQ9cYuLKduPUi87rA_84X3m53hOhyK8qTLaYJtkuSQ");'>
+</div>
+</div>
+<button class="w-full py-3 px-4 flex items-center justify-center gap-2 rounded-lg bg-primary/10 text-[#0d1b13] dark:text-primary font-bold text-sm transition-transform active:scale-95">
+                    Pick this one
+                </button>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1a2e22] p-4 shadow-sm border border-black/5 dark:border-white/5 transition-all hover:shadow-md">
+<div class="flex justify-between items-start gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary/20 text-[#0d7a3a] dark:text-primary text-[10px] font-bold uppercase tracking-wider">Classic</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-[#0d1b13] dark:text-[#f8fcfa]">Salmon Rice Balls</h3>
+<p class="text-sm text-[#4c6656] dark:text-[#a8c2b3] leading-relaxed">Easy to hold, filling, and packed with Omega-3 for the day.</p>
+</div>
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-lg bg-center bg-no-repeat bg-cover" data-alt="Triangular rice balls wrapped in seaweed" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZbZ-S7XUrUpH4XRxyX5dthCrsM6zWMIiJD3OmVV1Rt6SCsNqAXMx2YXOP5ihBFZyPbv-tEn8iXys0H_vNZG4RZDB4ZIfMqfxbQWB1y8xL1Pe3KWj36ujNu53jLr_aamg3p-TrsufmB7PsRKVLeO0PjOJSe0d9ep-jClFHsQIDIHdgVxOiOAdrbRe3WdCpxFYZLVtqoVXZ3c_j5FkLC5FnagE5DGf8nlm6NtFfhB33kl-DXPQrbu1xEUHQJSoIySpFvfDjPMFPYV4");'>
+</div>
+</div>
+<button class="w-full py-3 px-4 flex items-center justify-center gap-2 rounded-lg bg-primary/10 text-[#0d1b13] dark:text-primary font-bold text-sm transition-transform active:scale-95">
+                    Pick this one
+                </button>
+</div>
+<!-- Footer Message -->
+<div class="mt-8 text-center pb-8">
+<p class="text-[#4c6656] dark:text-[#a8c2b3] text-xs font-medium italic">
+                    More ideas will arrive tomorrow morning.
+                </p>
+<div class="mt-4 flex justify-center opacity-20">
+<span class="material-symbols-outlined">flatware</span>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Navigation (iOS Style) -->
+<nav class="sticky bottom-0 w-full border-t border-black/5 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md px-6 py-3 flex justify-around">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[24px]">lunch_dining</span>
+<span class="text-[10px] font-bold">Menu</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#4c6656] dark:text-[#a8c2b3]">
+<span class="material-symbols-outlined text-[24px]">calendar_today</span>
+<span class="text-[10px] font-bold">History</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#4c6656] dark:text-[#a8c2b3]">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-bold">Settings</span>
+</button>
+</nav>
+</div>
+</body></html>
